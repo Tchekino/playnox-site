@@ -1,0 +1,96 @@
+/* PlayNox — pages publiques (playnox.fr). Couleurs de la marque : Design/Guidelines/DESIGN_SYSTEM.md */
+:root {
+  --bg: #0b0b0b;
+  --surface: #141414;
+  --border: #232323;
+  --text: #ffffff;
+  --muted: #b3b3b3;
+  --red: #e50914;
+  --deep-red: #b20710;
+  --max: 760px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: #ff4d55; text-underline-offset: 3px; }
+a:hover { color: #ff7a80; }
+
+/* En-tête */
+.top {
+  position: sticky; top: 0; z-index: 2;
+  background: rgba(11, 11, 11, 0.86);
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.top .in {
+  max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.top img { height: 22px; display: block; }
+.top nav { display: flex; gap: 18px; flex-wrap: wrap; }
+.top nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+.top nav a:hover, .top nav a[aria-current="page"] { color: var(--text); }
+
+/* Héros de l'accueil : rubans rouges en dégradés */
+.hero {
+  position: relative; overflow: hidden;
+  padding: 110px 20px 120px; text-align: center;
+  background:
+    linear-gradient(115deg, transparent 38%, rgba(229, 9, 20, 0.28) 48%, transparent 58%),
+    linear-gradient(115deg, transparent 52%, rgba(178, 7, 16, 0.22) 60%, transparent 68%),
+    radial-gradient(ellipse at 50% 0%, #1c0204 0%, var(--bg) 70%);
+}
+.hero img { width: min(520px, 82vw); height: auto; }
+.hero .tag { letter-spacing: 0.32em; font-size: 13px; color: var(--muted); margin: 18px 0 34px; text-transform: uppercase; }
+.hero p.lead { max-width: 620px; margin: 0 auto; font-size: 20px; color: #e6e6e6; }
+.badges { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 30px; }
+.badge {
+  border: 1px solid var(--border); background: var(--surface);
+  border-radius: 999px; padding: 6px 14px; font-size: 14px; color: var(--muted);
+}
+
+/* Contenu */
+main { max-width: var(--max); margin: 0 auto; padding: 48px 20px 80px; }
+h1 { font-size: 38px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
+h2 { font-size: 22px; margin: 42px 0 10px; }
+h3 { font-size: 18px; margin: 26px 0 6px; }
+.updated { color: var(--muted); font-size: 15px; margin: 0 0 30px; }
+p, li { color: #e2e2e2; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 18px 22px; margin: 18px 0;
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 10px; }
+.grid a.card { display: block; text-decoration: none; color: var(--text); margin: 0; transition: border-color .15s, transform .15s; }
+.grid a.card:hover { border-color: var(--red); transform: translateY(-2px); }
+.grid a.card strong { display: block; font-size: 18px; margin-bottom: 4px; }
+.grid a.card span { color: var(--muted); font-size: 15px; }
+table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; margin: 12px 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p, details ol, details ul { margin-bottom: 0; }
+
+/* Pied de page */
+footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+footer .in { max-width: 1080px; margin: 0 auto; padding: 26px 20px; display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: space-between; }
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--text); }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  h1 { font-size: 30px; }
+  .top .in { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .hero { padding: 80px 16px 90px; }
+  .hero p.lead { font-size: 18px; }
+}
