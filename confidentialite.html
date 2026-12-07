@@ -16,7 +16,7 @@
 </div></header>
 <main>
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour : 1er décembre 2026</p>
+<p class="updated">Dernière mise à jour : 7 décembre 2026</p>
 
 <p>Cette politique explique quelles données l’app PlayNox (Apple TV, iPhone, iPad) et le site playnox.fr traitent, pourquoi, et quels sont vos droits. PlayNox ne contient <strong>aucune publicité, aucun outil de mesure d’audience et aucun pistage</strong>, et ne vend aucune donnée.</p>
 
@@ -31,6 +31,8 @@
 <tr><td>Appareils connectés : nom, type, modèle, version de l’app, dates de connexion et de dernière utilisation</td><td>Afficher vos appareils et permettre leur déconnexion à distance</td><td>Serveur PlayNox</td></tr>
 <tr><td>Playlists : nom, type, et identifiants de connexion à votre fournisseur (adresse, nom d’utilisateur, mot de passe), <strong>chiffrés</strong> sur le serveur</td><td>Retrouver vos playlists sur tous vos appareils</td><td>Serveur PlayNox</td></tr>
 <tr><td>Profils (nom, avatar, réglages du contrôle parental), Ma liste, progression de lecture, chaînes récentes et réglages partagés</td><td>Synchroniser votre bibliothèque entre vos appareils</td><td>Serveur PlayNox</td></tr>
+<tr><td>Lectures en cours : titre regardé (film, série et épisode, ou chaîne et programme), position, durée, appareil qui lit, heures de début et de dernière activité</td><td>Montrer sur vos autres appareils ce qui est en lecture, ne pas dépasser le nombre de connexions de votre abonnement, permettre « Reprendre ici » et « Arrêter » à distance</td><td>Serveur PlayNox</td></tr>
+<tr><td>Jeton de notification de l’iPhone, si l’option « Lectures des autres appareils sur l’écran verrouillé » est activée</td><td>Afficher sur l’écran verrouillé et dans la Dynamic Island de l’iPhone la lecture d’un autre de vos appareils (titre, épisode ou programme, progression, nom de l’appareil)</td><td>Serveur PlayNox, Apple</td></tr>
 <tr><td>Offre (gratuite ou Premium) et date d’échéance</td><td>Activer les avantages d’un abonnement, s’il est proposé</td><td>Serveur PlayNox</td></tr>
 <tr><td>Journaux techniques des connexions au compte (adresse IP, date, appareil)</td><td>Sécurité du compte et prévention des abus</td><td>Serveur PlayNox</td></tr>
 <tr><td>Achats in-app, seulement si un abonnement est proposé dans l’app (identifiant de votre compte PlayNox, transactions App Store) — la version actuelle n’en propose pas</td><td>Gérer l’abonnement Premium sur tous vos appareils</td><td>Apple, RevenueCat</td></tr>
@@ -42,14 +44,14 @@
 <p>Le catalogue de vos playlists, les images en cache et les identifiants de connexion à vos services restent sur votre appareil (identifiants dans le trousseau d’Apple).</p>
 
 <h3>Ce que nous ne voyons pas</h3>
-<p>Vos vidéos et chaînes sont lues directement depuis le serveur de votre fournisseur : elles ne transitent jamais par les serveurs de PlayNox, et nous ne savons pas ce que vous regardez en dehors de la progression et des listes que l’app synchronise pour vous.</p>
+<p>Vos vidéos et chaînes sont lues directement depuis le serveur de votre fournisseur : elles ne transitent jamais par les serveurs de PlayNox, et nous ne savons pas ce que vous regardez en dehors de la progression, des listes et des lectures en cours que l’app synchronise pour vous.</p>
 
 <h2>Services tiers</h2>
 <p>Pour fonctionner, PlayNox fait appel aux prestataires suivants. Chacun ne reçoit que ce qui est nécessaire à son service.</p>
 <ul>
 <li><strong>Supabase</strong> : hébergement du serveur et de la base de données PlayNox, dans l’Union européenne (région de Paris). <a href="https://supabase.com/privacy">Politique de Supabase</a>.</li>
 <li><strong>Resend</strong> : envoi de l’e-mail contenant votre code de connexion (votre adresse e-mail). <a href="https://resend.com/legal/privacy-policy">Politique de Resend</a>.</li>
-<li><strong>Apple</strong> : « Se connecter avec Apple » et achats in-app. <a href="https://www.apple.com/fr/legal/privacy/">Politique d’Apple</a>.</li>
+<li><strong>Apple</strong> : « Se connecter avec Apple », achats in-app, et service de notifications qui affiche une lecture en cours sur l’écran verrouillé de vos iPhone (reçoit le titre, l’épisode ou le programme, la progression et le nom de l’appareil qui lit). <a href="https://www.apple.com/fr/legal/privacy/">Politique d’Apple</a>.</li>
 <li><strong>RevenueCat</strong> (États-Unis) : gestion des abonnements, seulement si un abonnement est proposé dans l’app (pas dans la version actuelle) ; reçoit l’identifiant de votre compte PlayNox, les transactions App Store et des informations techniques sur l’appareil (modèle, système, pays de la boutique), pas votre e-mail. <a href="https://www.revenuecat.com/privacy">Politique de RevenueCat</a>.</li>
 <li><strong>TMDB</strong> (The Movie Database) : affiches, résumés, distributions et tendances. L’app interroge TMDB avec les titres de votre catalogue ; TMDB voit l’adresse IP de votre appareil. <a href="https://www.themoviedb.org/privacy-policy">Politique de TMDB</a>.</li>
 <li><strong>MDBList</strong> et <strong>IntroDB</strong> : notes des films et séries, moments de générique à passer. Ces services reçoivent l’identifiant du titre consulté et voient l’adresse IP de votre appareil.</li>
@@ -65,7 +67,9 @@
 <ul>
 <li>Données du compte, playlists, bibliothèque et appareils : tant que votre compte existe. « Supprimer le compte » (Réglages › Compte) les efface définitivement de nos serveurs.</li>
 <li>Demandes de connexion par code (association d’un appareil) : quelques minutes ; traces d’essais erronés : 24 heures.</li>
-<li>Appareil déconnecté à distance : sa fiche est supprimée immédiatement.</li>
+<li>Appareil déconnecté à distance : sa fiche est supprimée immédiatement, avec ses lectures en cours et son jeton de notification.</li>
+<li>Lectures en cours : effacées environ un jour après la fin de la lecture (une copie technique du dernier état affiché sur l’écran verrouillé peut être gardée jusqu’à 2 jours si Apple n’a pas confirmé la fin de l’affichage).</li>
+<li>Jeton de notification de l’iPhone : tant que l’iPhone reste connecté au compte (l’option désactivée, plus rien ne lui est envoyé).</li>
 <li>Journaux techniques des connexions : durée limitée fixée par notre hébergeur Supabase.</li>
 <li>Les prestataires (Apple, RevenueCat…) conservent leurs propres données selon leurs politiques, par exemple pour les obligations comptables liées aux achats.</li>
 </ul>
