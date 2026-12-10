@@ -3,9 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PlayNox — le lecteur pour vos playlists</title>
-<meta name="description" content="PlayNox, lecteur de playlists IPTV pour Apple TV, iPhone et iPad. L'app ne fournit aucun contenu.">
+<title>PlayNox — le lecteur IPTV élégant pour Apple TV, iPhone et iPad</title>
+<meta name="description" content="Vos playlists Xtream Codes et M3U deviennent un vrai catalogue : films, séries, TV en direct, guide des programmes, 4K, Dolby Vision et Atmos. L'app ne fournit aucun contenu.">
 <meta name="theme-color" content="#0b0b0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayNox">
+<meta property="og:title" content="PlayNox — le lecteur IPTV élégant pour Apple TV, iPhone et iPad">
+<meta property="og:description" content="Vos playlists Xtream Codes et M3U deviennent un vrai catalogue : films, séries, TV en direct, guide des programmes, 4K, Dolby Vision et Atmos. L'app ne fournit aucun contenu.">
+<meta property="og:image" content="https://playnox.fr/assets/cinematic.jpg">
 <link rel="icon" href="/assets/playnox-monogram.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -14,28 +19,183 @@
 <a href="/" aria-label="PlayNox, accueil"><img src="/assets/playnox-wordmark.svg" alt="PlayNox"></a>
 <nav aria-label="Pages"><a href="/assistance">Assistance</a><a href="/confidentialite">Confidentialité</a><a href="/conditions">Conditions</a><a href="/mentions-legales">Mentions légales</a></nav>
 </div></header>
-<section class="hero">
-<img src="/assets/playnox-wordmark.svg" alt="PlayNox">
-<p class="tag">The ultimate media player</p>
-<p class="lead">Le lecteur élégant pour vos propres playlists Xtream Codes et M3U, pensé d’abord pour l’Apple TV, et disponible sur iPhone et iPad.</p>
-<div class="badges">
-<span class="badge">Apple TV</span><span class="badge">iPhone</span><span class="badge">iPad</span>
-</div>
+<div class="home">
+
+<!-- Héros : fond cinématique de la marque, maquette Apple TV -->
+<section class="h-hero">
+  <div class="h-bg" aria-hidden="true"></div>
+  <div class="h-in">
+    <div class="h-copy">
+      <p class="eyebrow" lang="en">The ultimate media player</p>
+      <h1>Votre playlist mérite<br><span class="red">une salle de cinéma.</span></h1>
+      <p class="lead">PlayNox transforme vos playlists Xtream Codes et M3U en un catalogue élégant&nbsp;: films, séries, TV en direct et guide des programmes. Pensé d’abord pour l’Apple TV, et aussi sur iPhone et iPad.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://apps.apple.com/fr/app/playnox/id6840572460">Télécharger sur l’App Store</a>
+        <a class="btn ghost" href="#fonctions">Découvrir l’app</a>
+      </div>
+      <ul class="chips" aria-label="Appareils">
+        <li>iPhone</li><li>iPad</li><li>Apple TV · bientôt</li><li>Gratuit</li>
+      </ul>
+    </div>
+
+    <figure class="tv" role="img" aria-label="Aperçu de l’accueil de PlayNox sur Apple TV">
+      <div class="tv-screen" aria-hidden="true">
+        <div class="ui-feature">
+          <div class="ui-feature-art"></div>
+          <div class="ui-feature-txt">
+            <span class="ui-kicker">À la une</span>
+            <span class="ui-title-bar w60"></span>
+            <span class="ui-line w80"></span><span class="ui-line w50"></span>
+            <span class="ui-pills"><i>4K</i><i>HDR</i><i>Atmos</i></span>
+            <span class="ui-play">▶ Regarder</span>
+          </div>
+        </div>
+        <div class="ui-row-label">Top 10 du jour</div>
+        <div class="ui-row">
+          <span class="p p1"><b>1</b></span><span class="p p2 focus"><b>2</b></span><span class="p p3"><b>3</b></span><span class="p p4"><b>4</b></span><span class="p p5"><b>5</b></span><span class="p p6"><b>6</b></span>
+        </div>
+      </div>
+      <div class="tv-foot" aria-hidden="true"></div>
+    </figure>
+  </div>
+  <a class="scroll-hint" href="#fonctions" aria-label="Voir la suite"><span></span></a>
 </section>
-<main>
-<h2>Votre playlist, un vrai catalogue</h2>
-<p>Ajoutez la playlist fournie par votre fournisseur : PlayNox en fait un catalogue clair, avec films, séries, chaînes en direct et guide des programmes, et reprend votre lecture d’un appareil à l’autre grâce à votre compte.</p>
-<div class="card">
-<strong>PlayNox ne fournit aucun contenu.</strong> L’app lit uniquement les playlists que vous ajoutez vous-même, auprès d’un fournisseur de votre choix. Vous êtes responsable de disposer des droits sur les contenus que vous regardez.
+
+<!-- Bandeau des points forts -->
+<section class="h-strip" aria-label="Points forts">
+  <div class="strip-in">
+    <div><strong>4K</strong><span>Ultra HD</span></div>
+    <div><strong>HDR10</strong><span>et Dolby Vision</span></div>
+    <div><strong>Dolby Atmos</strong><span>son immersif</span></div>
+    <div><strong>Xtream · M3U</strong><span>vos playlists</span></div>
+    <div><strong>Synchro</strong><span>sur tous vos écrans</span></div>
+  </div>
+  <p class="strip-note">Selon votre matériel et les sources de votre fournisseur.</p>
+</section>
+
+<!-- Fonctions -->
+<section id="fonctions" class="h-features">
+
+  <article class="feat reveal">
+    <div class="feat-txt">
+      <p class="eyebrow">Un vrai catalogue</p>
+      <h2>Fini les listes interminables.</h2>
+      <p>PlayNox range votre playlist comme une plateforme de streaming&nbsp;: affiches, résumés, distribution et bandes-annonces, Top&nbsp;10 du jour et tendances parmi vos propres titres.</p>
+      <ul class="ticks">
+        <li>Versions d’un même film regroupées (4K, HDR, langues)</li>
+        <li>Recherche rapide, Ma liste et reprise de lecture</li>
+        <li>Séries classées par saison, épisode suivant automatique</li>
+      </ul>
+    </div>
+    <div class="feat-visual">
+      <div class="mock grid-mock" aria-hidden="true">
+        <div class="gm-search"><span>⌕</span><i></i></div>
+        <div class="gm-tabs"><b>Films</b><i>Séries</i><i>Direct</i><i>Ma liste</i></div>
+        <div class="gm-grid">
+          <span class="p p1"></span><span class="p p3"></span><span class="p p5 focus"></span><span class="p p2"></span>
+          <span class="p p6"></span><span class="p p4"></span><span class="p p1"></span><span class="p p3"></span>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="feat alt reveal">
+    <div class="feat-txt">
+      <p class="eyebrow">TV en direct</p>
+      <h2>Le direct, sans rien rater.</h2>
+      <p>Vos chaînes par catégorie, vos favoris et un guide des programmes clair. Mettez le direct en pause, revenez en arrière, et regardez le replay quand votre fournisseur le propose.</p>
+      <ul class="ticks">
+        <li>Guide des programmes intégré</li>
+        <li>Pause et retour en arrière dans le direct, selon la chaîne</li>
+        <li>Reconnexion automatique en cas de coupure</li>
+      </ul>
+    </div>
+    <div class="feat-visual">
+      <div class="mock guide-mock" aria-hidden="true">
+        <div class="gd-head"><span></span><i>20:00</i><i>20:30</i><i>21:00</i><i>21:30</i></div>
+        <div class="gd-row"><span class="ch c1"></span><b style="flex:2" class="on">Journal</b><b style="flex:4">Film du soir</b></div>
+        <div class="gd-row"><span class="ch c2"></span><b style="flex:3">Magazine</b><b style="flex:3">Documentaire</b></div>
+        <div class="gd-row"><span class="ch c3"></span><b style="flex:5" class="live">Sport · en direct</b><b style="flex:1">Débat</b></div>
+        <div class="gd-row"><span class="ch c4"></span><b style="flex:1">Météo</b><b style="flex:5">Série</b></div>
+        <div class="gd-now" style="left:44%"></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="feat reveal">
+    <div class="feat-txt">
+      <p class="eyebrow">Un lecteur complet</p>
+      <h2>L’image et le son, à la hauteur.</h2>
+      <p>Un moteur de lecture moderne qui exploite votre Apple TV&nbsp;: 4K, HDR10, Dolby Vision et Dolby Atmos lorsque vos sources et votre matériel le permettent.</p>
+      <ul class="ticks">
+        <li>Pistes audio et sous-titres, recherche de sous-titres en ligne</li>
+        <li>Passage automatique du générique</li>
+        <li>Reprise exactement là où vous vous êtes arrêté</li>
+      </ul>
+    </div>
+    <div class="feat-visual">
+      <div class="mock player-mock" aria-hidden="true">
+        <div class="pl-art"></div>
+        <div class="pl-badges"><i>4K</i><i>Dolby Vision</i><i>Dolby Atmos</i></div>
+        <div class="pl-skip">Passer le générique</div>
+        <div class="pl-bar"><span></span></div>
+        <div class="pl-time"><i>1:12:40</i><i>−34:05</i></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="feat alt reveal">
+    <div class="feat-txt">
+      <p class="eyebrow">Tous vos écrans</p>
+      <h2>Commencez sur la TV, finissez au lit.</h2>
+      <p>Connectez-vous avec Apple ou par e-mail&nbsp;: vos playlists (chiffrées), profils, Ma liste et progression vous suivent d’un appareil à l’autre. L’Apple TV se connecte en scannant un simple QR&nbsp;code.</p>
+      <ul class="ticks">
+        <li>Profils séparés pour toute la famille</li>
+        <li>Profils enfants et contrôle parental</li>
+        <li>Appareils gérés depuis votre compte</li>
+      </ul>
+    </div>
+    <div class="feat-visual">
+      <div class="mock devices-mock" aria-hidden="true">
+        <div class="dv-tv"><div class="dv-qr"></div><span>Scannez pour vous connecter</span></div>
+        <div class="dv-phone"><div class="dv-notch"></div><div class="dv-ph-rows"><i></i><i></i><i></i></div><div class="dv-check">✓</div></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- Étapes -->
+<section class="h-steps reveal">
+  <p class="eyebrow center">Prêt en quelques instants</p>
+  <h2 class="center">Trois étapes, et c’est parti.</h2>
+  <ol class="steps">
+    <li><span class="num">1</span><h3>Installez PlayNox</h3><p>Gratuitement, depuis l’App Store sur iPhone ou iPad (Apple TV&nbsp;: bientôt).</p></li>
+    <li><span class="num">2</span><h3>Ajoutez votre playlist</h3><p>Identifiants Xtream Codes ou adresse M3U fournis par votre fournisseur.</p></li>
+    <li><span class="num">3</span><h3>Installez-vous</h3><p>Le catalogue se construit tout seul. Il n’y a plus qu’à choisir.</p></li>
+  </ol>
+</section>
+
+<!-- Questions -->
+<section class="h-faq reveal">
+  <h2 class="center">Questions fréquentes</h2>
+  <details><summary>PlayNox fournit-il des chaînes ou des films&nbsp;?</summary><p>Non. PlayNox est un lecteur&nbsp;: il ne fournit aucun contenu, ni chaînes, ni films, ni séries, ni playlists. Il lit uniquement les sources que vous ajoutez vous-même, auprès d’un fournisseur de votre choix.</p></details>
+  <details><summary>Quels formats de playlist sont pris en charge&nbsp;?</summary><p>Les comptes Xtream Codes (serveur, identifiant, mot de passe) et les playlists M3U, avec leur guide des programmes.</p></details>
+  <details><summary>Sur quels appareils fonctionne PlayNox&nbsp;?</summary><p>iPhone et iPad dès aujourd’hui&nbsp;; la version Apple TV arrive très bientôt. Une même app, et votre compte synchronise tout entre vos appareils.</p></details>
+  <details><summary>Combien coûte PlayNox&nbsp;?</summary><p>L’app est gratuite sur l’App Store.</p></details>
+  <p class="center more">Une autre question&nbsp;? <a href="/assistance">Consultez l’assistance</a>.</p>
+</section>
+
+<!-- Appel final -->
+<section id="telecharger" class="h-final reveal">
+  <img src="/assets/playnox-monogram.svg" alt="" class="mono">
+  <h2>Votre prochaine soirée commence ici.</h2>
+  <p>Recherchez «&nbsp;PlayNox&nbsp;» dans l’App Store de votre iPhone ou iPad. Bientôt sur Apple TV.</p>
+  <a class="btn primary" href="https://apps.apple.com/fr/app/playnox/id6840572460" data-store-only>Télécharger sur l’App Store</a>
+  <p class="disclaimer"><strong>PlayNox ne fournit aucun contenu.</strong> L’app lit uniquement les playlists que vous ajoutez vous-même. Vous êtes responsable de disposer des droits sur les contenus que vous regardez. Informations sur les films et séries&nbsp;: TMDB (ce produit utilise l’API de TMDB mais n’est ni approuvé ni certifié par TMDB).</p>
+</section>
+
 </div>
-<h2>Liens utiles</h2>
-<div class="grid">
-<a class="card" href="/assistance"><strong>Assistance</strong><span>Questions fréquentes et contact</span></a>
-<a class="card" href="/confidentialite"><strong>Confidentialité</strong><span>Vos données et vos droits</span></a>
-<a class="card" href="/conditions"><strong>Conditions</strong><span>Utilisation et abonnement Premium</span></a>
-<a class="card" href="/mentions-legales"><strong>Mentions légales</strong><span>Éditeur et hébergeur</span></a>
-</div>
-</main>
+<script src="/assets/home.js"></script>
 
 <footer><div class="in">
 <span>© 2026 PlayNox</span>
