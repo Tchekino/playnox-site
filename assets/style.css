@@ -78,7 +78,8 @@ footer a:hover { color: var(--text); }
 }
 
 /* ───────── Accueil immersif (pages/index.html) ───────── */
-.home { overflow-x: hidden; }
+/* clip (et non hidden) : ne crée pas de zone de défilement, sinon le bandeau restait affiché sous l'en-tête en défilant */
+.home { overflow-x: clip; }
 .home h1, .home h2, .home h3 { letter-spacing: -0.02em; }
 .home .red { color: var(--red); background: linear-gradient(90deg, #ff2a33, #b20710); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.28em; font-size: 12px; font-weight: 600; color: #ff4d55; margin: 0 0 14px; }
@@ -94,7 +95,7 @@ footer a:hover { color: var(--text); }
 .btn.ghost:hover { color: #fff; background: rgba(255,255,255,.1); }
 
 /* Héros */
-.h-hero { position: relative; min-height: calc(100vh - 52px); display: flex; align-items: center; padding: 70px 24px 110px; isolation: isolate; }
+.h-hero { position: relative; overflow: clip; min-height: calc(100vh - 52px); display: flex; align-items: center; padding: 70px 24px 110px; isolation: isolate; }
 .h-bg { position: absolute; inset: 0; z-index: -1; background: url(/assets/cinematic.jpg) center / cover no-repeat; animation: drift 24s ease-in-out infinite alternate; }
 .h-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,11,11,.2) 0%, rgba(11,11,11,.35) 60%, var(--bg) 100%), linear-gradient(90deg, rgba(11,11,11,.75) 0%, transparent 60%); }
 @keyframes drift { from { transform: scale(1.04); } to { transform: scale(1.12) translateX(-2%); } }
@@ -141,7 +142,8 @@ footer a:hover { color: var(--text); }
 
 /* Bandeau des points forts */
 .h-strip { border-block: 1px solid var(--border); background: linear-gradient(180deg, #0f0f0f, #0b0b0b); padding: 30px 24px 18px; }
-.strip-in { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; text-align: center; }
+.strip-in { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 22px 16px; text-align: center; }
+.strip-in > div { flex: 1 1 180px; max-width: 220px; }
 .strip-in strong { display: block; font-size: 20px; font-weight: 800; }
 .strip-in span { color: var(--muted); font-size: 14px; }
 .strip-note { text-align: center; color: #808080; font-size: 12px; margin: 16px 0 0; }
@@ -226,14 +228,13 @@ footer a:hover { color: var(--text); }
   .tv-screen { transform: none; }
   .feat { grid-template-columns: 1fr; gap: 36px; padding: 50px 0; }
   .feat.alt .feat-txt { order: 0; }
-  .strip-in { grid-template-columns: repeat(3, 1fr); row-gap: 22px; }
   .steps { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .h-hero { padding: 40px 18px 90px; min-height: 0; }
   .h-copy .lead { font-size: 17px; }
   .btn { width: 100%; justify-content: center; }
-  .strip-in { grid-template-columns: repeat(2, 1fr); }
+  .strip-in > div { flex-basis: 140px; }
   .home .p b { font-size: 16px; }
   .devices-mock { min-height: 0; padding-bottom: 60px; }
   .dv-tv { width: 92%; font-size: 11px; }
